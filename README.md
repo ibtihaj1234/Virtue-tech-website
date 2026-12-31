@@ -66,3 +66,4 @@ For this static single-page site, no environment variables are required.
 - Check all text, contact links and mobile layout.
 - Do not publish client names, project photos or logos unless you have permission.
 # Virtue-tech-website
+# Virtue-tech-website
